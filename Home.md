@@ -33,13 +33,7 @@ Configurer le transfert de port sur la box.
 
 ### ESP8266 sur Arduino IDE
 
-Sur https://github.com/esp8266/Arduino/blob/master/README.md.
 
-Lancer l'IDE Arduino.
-
-Dans Préférences, ajouter l'URL https://arduino.esp8266.com/stable/package_esp8266com_index.json.
-
-Dans Outils, Gestionnaire de cartes, Installer ESP8266.
 
 https://www.fais-le-toi-meme.fr/fr/electronique/tutoriel/programmes-arduino-executes-sur-esp8266-arduino-ide
 
