@@ -1,37 +1,28 @@
-# Welcome to the weather-station wiki
-
 Station météo pour la maison.
 
-## Partie serveur (Raspberry)
+Partie serveur (Raspberry).
++ MQTT broker.
++ NodeJS server & React app.
++ Nginx reverse proxy.
++ InfluxDB database.
 
-1. Installation du broker MQTT
-2. Installation du serveur NodeJS
-3. Développement de l'application React
-4. Installation d'un reverse proxy Nginx
-5. Installation d'InfluxDB
+Partie capteurs (Arduino, ESP8266,...)
++ Arduino IDE.
++ Arduino Uno & Ethernet shield.
++ ESP8266.
 
 
 
 
 Configurer le transfert de port sur la box.
 
-### Installation d'InfluxDB
-
-https://www.terminalbytes.com/temperature-using-raspberry-pi-grafana/
 
 
+## 
 
-## Partie capteurs (Arduino, ESP8266,...)
 
-Arduino + Ethernet shield
 
-### Capteur d'humidité et températeur DHT11
-
-Aller sur https://github.com/adafruit/DHT-sensor-library et télécharger la librairie.
-
-Télécharger également https://github.com/adafruit/Adafruit_Sensor.
-
-Dézipper et copier ces deux librairies dans ~/arduino-1.8.5/libraries/.
+### 
 
 ### Ethernet
 
