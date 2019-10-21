@@ -11,26 +11,4 @@ Partie capteurs (Arduino, ESP8266,...)
 + Arduino Uno & Ethernet shield.
 + ESP8266.
 
-
-
-
 Configurer le transfert de port sur la box.
-
-
-
-## 
-
-
-
-### 
-
-### Ethernet
-
-
-
-### Client MQTT
-
-
-### ESP8266 sur Arduino IDE
-
-
