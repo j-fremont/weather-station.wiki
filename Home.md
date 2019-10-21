@@ -34,25 +34,3 @@ Configurer le transfert de port sur la box.
 ### ESP8266 sur Arduino IDE
 
 
-
-https://www.fais-le-toi-meme.fr/fr/electronique/tutoriel/programmes-arduino-executes-sur-esp8266-arduino-ide
-
-Pour Télécharger un sketch :
-
-https://www.instructables.com/id/Minitaure-Weather-Station-ESP8266/
-
-https://www.instructables.com/id/ESP-12F-ESP8266-Module-Minimal-Breadboard-for-Flas/
-
-1. Avant la fin de la compilation, rester appuyer sur le bouton Flash.
-2. Puis pendant "Connecting........_____....._____....._____....._____....._", appui bref sur le bouton Reset.
-3. A la fin de "Wrote XXXXXX bytes...", relacher le bouton Flash.
-
-### Problème "Carte generic (plateforme esp8266, package esp8266) est inconnue" quand on compile le sketch
-
-Il y a deux versions de la librairie esp8266 dans /root/.arduino15.
-
-Aller dans Préférences et cliquer sur le lien en bas /root/.arduino15/preferences.txt.
-
-Dans /root/.arduino15/packages/esp8266/hardware/esp8266/2.5.1, supprimer la librairie en trop.
-
-
