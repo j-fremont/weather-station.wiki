@@ -80,26 +80,6 @@ Puis prendre en compte les modifications.
 [pi@raspberry]$ source ~/.profile
 ```
 
-## Développement de l'application React
-
-Installer l'outil pour créer une app React.
-```
-[fremont@presario]$ npm install -g create-react-app
-```
-
-Créer l'application.
-```
-[fremont@presario]~/projets_react$ create-react-app weather-app
-```
-
-Installer les librairies.
-```
-[fremont@presario]~/projets_react/weather-app$ npm install --save react react-dom
-[fremont@presario]~/projets_react/weather-app$ npm install --save bootstrap reactstrap
-[fremont@presario]~/projets_react/weather-app$ npm install --save mqtt
-[fremont@presario]~/projets_react/weather-app$ npm install --save influx
-```
-
 Lancement du serveur.
 ```
 [pi@raspberry]~/projets_react/weather-app$ node server.js
