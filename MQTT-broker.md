@@ -1,5 +1,3 @@
-# MQTT broker install
-
 Se logger sur le Raspberry.
 ```
 [fremont@presario]$ ssh pi@192.168.1.xx
