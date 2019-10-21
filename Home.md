@@ -30,11 +30,6 @@ Configurer le transfert de port sur la box.
 
 ### Client MQTT
 
-Lancer l'IDE Arduino et installer PubSubClient : menu Croquis/Inclure une bibliothèque/Gérer les bibliothèques (filtrer la recherche avec "MQTT").
-
-Si besoin, un exemple de subscribe avec callback ici : http://www.rgot.org/mqtt-utilisation-avec-arduino/.
-
-https://www.carnetdumaker.net/articles/utiliser-les-entrees-sorties-numeriques-dune-carte-arduino-genuino/
 
 ### ESP8266 sur Arduino IDE
 
