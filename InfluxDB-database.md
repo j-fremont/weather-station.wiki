@@ -1,6 +1,6 @@
 https://bentek.fr/influxdb-grafana-raspberry-pi/
 
-Install InfluxDB.
+Install.
 
 ```
 [pi@raspberry]$ sudo -i
@@ -11,7 +11,7 @@ Install InfluxDB.
 [pi@raspberry]$ sudo vi /etc/influxdb/influxdb.conf
 ```
 
-Configure InfluxDB.
+Configure.
 
 ```
 [http]
