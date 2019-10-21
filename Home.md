@@ -26,7 +26,7 @@ Configurer le transfert de port sur la box.
 
 ### Ethernet
 
-Simplement inclure Ethernet.h. Une alternative à MQTT et d'utiliser la librarie SPI pour une liaison serie (voir dans les exemples de l'Arduino Studio).
+
 
 ### Client MQTT
 
