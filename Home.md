@@ -1,6 +1,6 @@
 Station météo pour la maison.
 
-![](pictures/schema.png)
+![pictures/schema.png](https://github.com/j-fremont/weather-station/blob/master/pictures/schema.png)
 
 Partie serveur (Raspberry).
 + MQTT broker.
