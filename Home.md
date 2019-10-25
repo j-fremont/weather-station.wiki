@@ -1,5 +1,7 @@
 Station météo pour la maison.
 
+![](pictures/schema.png)
+
 Partie serveur (Raspberry).
 + MQTT broker.
 + NodeJS server & React app.
