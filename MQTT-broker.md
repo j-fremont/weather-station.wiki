@@ -5,6 +5,7 @@ Se logger sur le Raspberry.
 
 Installer Mosquitto.
 ```
+[pi@raspberry]$ sudo apt-get update
 [pi@raspberry]$ sudo apt-get install mosquitto mosquitto-clients
 ```
 
