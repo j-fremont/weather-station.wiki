@@ -13,18 +13,6 @@ Pour démarrer Mosquitto automatiquement.
 [pi@raspberry]$ sudo systemctl enable mosquitto.service
 ```
 
-Pour configurer une IP fixe sur le Raspberry, dans /etc/dhcpcd.conf :
-```
-static ip_address=192.168.1.10/24
-static routers=192.168.1.1
-static domain_name_servers=192.168.1.1
-```
-
-Et relancer la configuration réseau.
-```
-[pi@raspberry]$ sudo /etc/init.d/networking restart
-```
-
 Pour tester le serveur MQTT, sur un terminal du PC, installer le client Mosquitto.
 ```
 [fremont@presario]$ sudo apt-get install mosquitto-clients
