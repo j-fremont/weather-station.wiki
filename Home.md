@@ -11,8 +11,10 @@ Contrôleurs.
 
 Serveur sur Raspberry PI 4, avec :
 + [MQTT](MQTT) : Mosquitto.
-+ NodeJS : serveur Express et app React.
-+ Nginx : reverse proxy.
-+ InfluxDB : time series database.
++ [NodeJS](NodeJS) : serveur Express et app React.
++ [Nginx](Nginx) : reverse proxy.
++ [InfluxDB](InfluxDB) : time series database.
 + Grafana : data vizualisation.
 + No IP : pour les accès depuis le WAN.
+
+Commencé avec [Raspbian](Raspbian) puis avec [Hypriot](Hypriot).
