@@ -10,7 +10,7 @@ Contrôleurs.
 + [ESP8266](ESP8266), series 01 et 12F.
 
 Serveur sur Raspberry PI 4, avec :
-+ [MQTT](MQTT) : Mosquitto.
++ [Mosquitto](Mosquitto) : broker MQTT.
 + [NodeJS](NodeJS) : serveur Express et app React.
 + [Nginx](Nginx) : reverse proxy.
 + [InfluxDB](InfluxDB) : time series database.
