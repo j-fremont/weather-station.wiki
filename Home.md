@@ -15,6 +15,6 @@ Serveur sur Raspberry PI 4, avec :
 + [Nginx](Nginx) : reverse proxy.
 + [InfluxDB](InfluxDB) : time series database.
 + Grafana : data vizualisation.
-+ No IP : pour les accès depuis le WAN.
++ NoIP : pour les accès depuis le WAN.
 
 Commencé avec [Raspbian](Raspbian) puis avec [Hypriot](Hypriot).
