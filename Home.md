@@ -1,16 +1,18 @@
-Station météo pour la maison.
-
 ![pictures/schema.png](https://github.com/j-fremont/weather-station/blob/master/pictures/schema.png)
 
-Partie serveur (Raspberry).
-+ MQTT broker.
-+ NodeJS server & React app.
-+ Nginx reverse proxy.
-+ InfluxDB database.
+Capteurs.
++ DHT11 : humidité et température.
++ BMP280 : pression barométrique, température et altitude.
++ TLS2591 : luminosité.
 
-Partie capteurs (Arduino, ESP8266,...)
-+ Arduino IDE.
+Contrôleurs.
 + Arduino Uno & Ethernet shield.
-+ ESP8266.
++ ESP8266, series 01 et 12F.
 
-Configurer le transfert de port sur la box.
+Serveur sur Raspberry PI 4, avec :
++ MQTT : Mosquitto.
++ NodeJS : serveur Express et app React.
++ Nginx : reverse proxy.
++ InfluxDB : time series database.
++ Grafana : data vizualisation.
++ No IP : pour les accès depuis le WAN.
