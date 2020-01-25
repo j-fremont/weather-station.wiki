@@ -53,3 +53,11 @@ time                           sensor1 sensor2
 > select mean(temperature),mean(humidity),mean(luminosity) from weather where sensor='room1' group by time(10s) fill(0) order by desc
 > exit
 ```
+
+Lancer un client distant.
+
+```
+$ influx -host 192.168.1.10 -port 8086 -precision rfc3339
+```
+
+
