@@ -54,10 +54,15 @@ time                           sensor1 sensor2
 > exit
 ```
 
+Lancer le conteneur Influxdb.
+
+```
+[hypriot]$ mkdir -p /srv/docker/influxdb
+[hypriot]$ docker run -p 8086:8086 -v /srv/docker/influxdb:/var/lib/influxdb influxdb
+```
+
 Lancer un client distant.
 
 ```
 $ influx -host 192.168.1.10 -port 8086 -precision rfc3339
 ```
-
-
