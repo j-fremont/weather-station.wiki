@@ -38,19 +38,25 @@ InfluxDB shell version: 1.7.8
 homedb
 > use homedb
 Using database homedb
-> insert temperature sensor1=18.5
-> insert temperature sensor2=35.8
-> select * from temperature
-name: temperature
-time                           sensor1 sensor2
-----                           ------- -------
-2019-09-15T10:20:23.709379761Z 18.5    
-2019-09-15T10:20:46.326459395Z         35.8
-> drop series from temperature
-> drop series from humidity
-> drop series from luminosity
-> select * from temperature group by * order by desc limit 2
-> select mean(temperature),mean(humidity),mean(luminosity) from weather where sensor='room1' group by time(10s) fill(0) order by desc
+> insert weather,sensor=inside temperature=10
+> insert weather,sensor=inside humidity=20
+> select * from weather
+name: weather
+time                           humidity sensor   temperature
+----                           -------- ------   -----------
+2020-01-27T12:36:36.246296947Z          inside   0
+2020-01-27T12:36:45.944641169Z 0        inside   
+> drop series from weather
+> select mean(temperature) as mean_temp, mean(humidity) as mean_hum from weather where sensor='inside' group by time(10s) fill(0) order by desc limit 30
+name: weather
+time                 mean_temp mean_hum
+----                 --------- --------
+2020-01-27T12:42:20Z 0         0
+...
+2020-01-27T12:40:50Z 0         0
+2020-01-27T12:40:40Z 0         20
+2020-01-27T12:40:30Z 0         0
+2020-01-27T12:40:20Z 10        0
 > exit
 ```
 
