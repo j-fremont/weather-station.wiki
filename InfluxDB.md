@@ -60,7 +60,9 @@ time                 mean_temp mean_hum
 > exit
 ```
 
-# Docker
+# Avec Docker
+
+Récupérer l'image.
 
 ```
 [hypriot]$ docker pull influxdb
