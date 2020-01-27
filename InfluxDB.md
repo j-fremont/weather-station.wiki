@@ -60,6 +60,12 @@ time                 mean_temp mean_hum
 > exit
 ```
 
+# Docker
+
+```
+[hypriot]$ docker pull influxdb
+```
+
 Lancer le conteneur Influxdb.
 
 ```
