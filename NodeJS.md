@@ -18,3 +18,11 @@ Puis prendre en compte les modifications.
 [pi@raspberry]$ source ~/.profile
 ```
 
+## Avec Docker
+
+Récupérer l'image.
+
+```
+[hypriot]$ docker pull node
+```
+
