@@ -26,4 +26,5 @@ $ npm install redux --save
 $ npm install react-redux --save
 $ npm install request-promise-lite --save
 $ npm install react-mapbox-gl mapbox-gl --save
+$ npm install d3 --save
 ```
