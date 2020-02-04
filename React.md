@@ -20,3 +20,10 @@ $ cd weather-app
 [weather-app]$ npm install recharts --save
 [weather-app]$ npm install influx mqtt --save
 ```
+Autres dépendances Javascript.
+```bash
+$ npm install redux --save
+$ npm install react-redux --save
+$ npm install request-promise-lite --save
+$ npm install react-mapbox-gl mapbox-gl --save
+```
