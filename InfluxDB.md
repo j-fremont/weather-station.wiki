@@ -72,7 +72,7 @@ Lancer le conteneur Influxdb.
 
 ```
 [hypriot]$ mkdir -p /srv/docker/influxdb
-[hypriot]$ docker run -p 8086:8086 -v /srv/docker/influxdb:/var/lib/influxdb influxdb
+[hypriot]$ docker run -p 8086:8086 -e INFLUXDB_DB=homedb -v /srv/docker/influxdb:/var/lib/influxdb influxdb
 ```
 
 Lancer un client distant.
