@@ -4,6 +4,8 @@ Flash Raspbian in a SD card.
 $ dd bs=4M if=2018-11-13-raspbian-stretch-lite.img of=/dev/sdb conv=fsync
 ```
 
+Pour ouvrir un SSH dès la première connexion, placer un fichier vide nommé *ssh* sur la partition boot.
+
 Pour changer le clavier en AZERTY.
 
 ```
@@ -33,3 +35,11 @@ Et relancer la configuration réseau.
 ```
 [pi@raspberry]$ sudo /etc/init.d/networking restart
 ```
+
+Pour installer Docker sur Raspbian.
+```
+[pi@raspberry]$ curl -sSL get.docker.com | sh
+[pi@raspberry]$ sudo usermod -aG docker pi
+```
+
+et relancer.
