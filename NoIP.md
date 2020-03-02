@@ -11,3 +11,9 @@ Configurer.
 ```
 [hypriot]$ docker run -ti -v "noip:/usr/local/etc/" hypriot/rpi-noip noip2 -C
 ```
+
+Lancer.
+
+```
+[hypriot]$ docker run -d -v "noip:/usr/local/etc/" --restart=always hypriot/rpi-noip
+```
