@@ -1,11 +1,6 @@
 Pour l'Arduino ethernet shield.
 + Simplement inclure Ethernet.h.
 
-Pour l'ESP8266.
-+ Sur https://github.com/esp8266/Arduino/blob/master/README.md.
-+ Dans les Préférences de l'IDE Arduino, ajouter l'URL https://arduino.esp8266.com/stable/package_esp8266com_index.json.
-+ Dans Outils, Gestionnaire de cartes, Installer ESP8266.
-
 Pour DHT11 (capteur d'humidité et température).
 + Aller sur https://github.com/adafruit/DHT-sensor-library et télécharger la librairie.
 + Télécharger également https://github.com/adafruit/Adafruit_Sensor.
