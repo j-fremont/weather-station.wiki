@@ -6,3 +6,7 @@ Récupérer l'image.
 ```
 
 ![pictures/grafana.png](https://github.com/j-fremont/weather-station/blob/master/pictures/grafana.png)
+
+Charger une source de données.
+
+Configuration, Data Source, Add Data Source, InfluxDB.
