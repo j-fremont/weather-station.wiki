@@ -30,3 +30,8 @@ server {
         }
 }
 ```
+
+Docker.
+```
+$ docker run --name rpi-nginx-reverse-proxy -d -p 80:80 rpi-nginx-reverse-proxy
+```
