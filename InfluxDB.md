@@ -1,3 +1,5 @@
+Documentation de la librairie InfluxDB Javascript : https://node-influx.github.io/
+
 https://bentek.fr/influxdb-grafana-raspberry-pi/
 
 Install.
