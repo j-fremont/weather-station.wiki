@@ -80,5 +80,5 @@ Lancer le conteneur Influxdb.
 Lancer un client distant.
 
 ```
-$ influx -host 192.168.1.10 -port 8086 -precision rfc3339
+influx -host 192.168.1.10 -port 8086 -precision rfc3339
 ```
