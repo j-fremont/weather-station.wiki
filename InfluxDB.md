@@ -4,6 +4,8 @@ https://bentek.fr/influxdb-grafana-raspberry-pi/
 
 Install.
 
+Voir https://docs.influxdata.com/influxdb/v1/introduction/install/.
+
 ```
 [pi@raspberry]$ sudo -i
 [pi@raspberry]$ curl -sL https://repos.influxdata.com/influxdb.key | sudo apt-key add -
