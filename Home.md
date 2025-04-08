@@ -1,4 +1,4 @@
-![pictures/schema.png](https://github.com/j-fremont/weather-station/blob/master/pictures/schema.png)
+![pictures/home.drawio.png](https://github.com/j-fremont/weather-station/blob/master/pictures/home.drawio.png)
 
 Capteurs.
 + DHT11 : humidité et température.
