@@ -66,21 +66,4 @@ time                 mean_temp mean_hum
 
 # Avec Docker
 
-Récupérer l'image.
-
-```
-[hypriot]$ docker pull influxdb
-```
-
-Lancer le conteneur Influxdb.
-
-```
-[hypriot]$ mkdir -p /srv/docker/influxdb
-[hypriot]$ docker run -p 8086:8086 -e INFLUXDB_DB=homedb -v /srv/docker/influxdb:/var/lib/influxdb influxdb
-```
-
-Lancer un client distant.
-
-```
-influx -host 192.168.1.10 -port 8086 -precision rfc3339
-```
+Voir projet https://github.com/j-fremont/rpi-alpine-influxdb.
